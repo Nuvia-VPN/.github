@@ -6,21 +6,21 @@
 
 Приложение для удобного подключения к VPN.
 
-<a href="https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/dd436e055f35015f5f14e232a100d55b746c6880/assets/install-android.svg" width="460" alt="Скачать Nuvia для Android"></a>
+<a href="https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/23a23fa9546686e7be3743ea4f1cb9d276d1ac99/assets/install-android.svg" width="460" alt="Скачать Nuvia для Android"></a>
 
-[Скачать и установить](https://github.com/Nuvia-VPN/releases) · [Что нового](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.2)
+[Скачать и установить](https://github.com/Nuvia-VPN/releases) · [Что нового](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.4)
 
 [Официальный сайт](https://nuviapro.org/) · [English](https://nuviapro.org/en/)
 
 </div>
 
-**Nuvia 1.4.2 для Android 7.0 и новее, 64-разрядных устройств.**
+**Nuvia 1.4.4 для Android 7.0 и новее, 64-разрядных устройств.**
 
-На главном экране PRO остаток трафика теперь виден в центре карточки. По сторонам показаны расход, лимит и срок действия подписки.
+В карточке PRO слева показаны расход и дата обновления трафика, в центре — остаток, справа — срок подписки. Если осталось меньше 10% трафика или до окончания PRO два дня и меньше, соответствующий показатель выделяется оранжевым.
 
-Если известна дата обновления лимита трафика, она показана отдельно от окончания подписки. На узком экране и при крупном шрифте подписи располагаются на отдельной строке.
+При открытии вкладки «Подписка» Nuvia обновляет устаревший статус и перепроверяет истёкший срок. При перебоях связи уже загруженные цены остаются видны. Перед оплатой приложение проверяет актуальные условия.
 
-Скачайте [APK 1.4.2](https://github.com/Nuvia-VPN/releases/releases/download/v1.4.2/Nuvia.apk) и установите его поверх прежней версии. Аккаунт и настройки сохранятся.
+Скачайте [APK 1.4.4](https://github.com/Nuvia-VPN/releases/releases/download/v1.4.4/Nuvia.apk) и установите его поверх прежней версии. Аккаунт и настройки сохранятся.
 
 - **Free — 1 ГБ в сутки.** Начать можно без почты.
 - **PRO — 500 ГБ в месяц.**
