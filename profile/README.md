@@ -6,19 +6,19 @@
 
 Приложение для удобного подключения к VPN.
 
-<a href="https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/d8ab045f179b13c3ce354e1088548b7480d017fa/assets/install-android.svg" width="460" alt="Скачать Nuvia для Android"></a>
+<a href="https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/6040823e18709599f2e50600984698b5e71541e6/assets/install-android.svg" width="460" alt="Скачать Nuvia для Android"></a>
 
-[Скачать и установить](https://github.com/Nuvia-VPN/releases) · [Что нового](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.8)
+[Скачать и установить](https://github.com/Nuvia-VPN/releases) · [Что нового](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.9)
 
 [Официальный сайт](https://nuviapro.org/) · [English](https://nuviapro.org/en/)
 
 </div>
 
-**Nuvia 1.4.8 для Android 7.0 и новее, 64-разрядных устройств.**
+**Nuvia 1.4.9 для Android 7.0 и новее, 64-разрядных устройств.**
 
-На экране локаций убрали дополнительную кнопку справки. Проверка доступности локаций по-прежнему запускается кнопкой «Пинг». Число рядом с локацией теперь округляется до целого.
+Обновили приветственный экран. При первом запуске можно сразу узнать о бесплатном трафике, подписке и поддержке в чате.
 
-Скачайте [APK 1.4.8](https://github.com/Nuvia-VPN/releases/releases/download/v1.4.8/Nuvia.apk) и установите его поверх прежней версии. Аккаунт и настройки сохранятся.
+Скачайте [APK 1.4.9](https://github.com/Nuvia-VPN/releases/releases/download/v1.4.9/Nuvia.apk) и установите его поверх прежней версии. Аккаунт и настройки сохранятся.
 
 - **Free — 1 ГБ в сутки.** Начать можно без почты.
 - **PRO — 500 ГБ в месяц.**
