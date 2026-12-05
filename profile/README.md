@@ -6,19 +6,19 @@
 
 Приложение для удобного подключения к VPN.
 
-<a href="https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/391cec83d9627db1c01339318c375f59f6a9903a/assets/install-android.svg" width="460" alt="Скачать Nuvia для Android"></a>
+<a href="https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/2c52268840b6596465318635f797867d2a91822a/assets/install-android.svg" width="460" alt="Скачать Nuvia для Android"></a>
 
-[Скачать и установить](https://github.com/Nuvia-VPN/releases) · [Что нового](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.10)
+[Скачать и установить](https://github.com/Nuvia-VPN/releases) · [Что нового](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.11)
 
 [Официальный сайт](https://nuviapro.org/) · [English](https://nuviapro.org/en/)
 
 </div>
 
-**Nuvia 1.4.10 для Android 7.0 и новее, 64-разрядных устройств.**
+**Nuvia 1.4.11 для Android 7.0 и новее, 64-разрядных устройств.**
 
-Nuvia распознаёт больше приложений, для которых выбранная локация разрешает обход VPN. При смене локации список пересчитывается. Ручные настройки сохраняются.
+При обращении в поддержку к логам можно приложить модель устройства, версии Android и Nuvia, выбранную локацию и настройки маршрутизации. Это поможет разобраться, почему приложение попало в обход VPN. Архив отправится только после нажатия «Отправить».
 
-Скачайте [APK 1.4.10](https://github.com/Nuvia-VPN/releases/releases/download/v1.4.10/Nuvia.apk) и установите его поверх прежней версии. Аккаунт и настройки сохранятся.
+Скачайте [APK 1.4.11](https://github.com/Nuvia-VPN/releases/releases/download/v1.4.11/Nuvia.apk) и установите его поверх прежней версии. Аккаунт и настройки сохранятся.
 
 - **Free — 1 ГБ в сутки.** Начать можно без почты.
 - **PRO — 500 ГБ в месяц.**
