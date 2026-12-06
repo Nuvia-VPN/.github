@@ -6,7 +6,8 @@
 
 Приложение для удобного подключения к VPN.
 
-<a href="https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/2c52268840b6596465318635f797867d2a91822a/assets/install-android.svg" width="460" alt="Скачать Nuvia для Android"></a>
+<a href="https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/2c52268840b6596465318635f797867d2a91822a/assets/install-android.svg" width="320" alt="Скачать Nuvia для Android"></a>
+<a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.11/Nuvia-Windows-1.0.11-x64.msi"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/main/assets/install-windows.svg" width="320" alt="Скачать Nuvia для Windows x64"></a>
 
 <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.11/Nuvia-Windows-1.0.11-x64.msi"><strong>Скачать для Windows x64</strong></a> · <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.11/Nuvia-Windows-1.0.11-arm64.msi"><strong>Скачать для Windows ARM64</strong></a>
 <br>Windows 11 · x64 для Intel и AMD, ARM64 для Snapdragon и других процессоров ARM64.
