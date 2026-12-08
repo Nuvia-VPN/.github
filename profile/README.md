@@ -12,17 +12,17 @@
 <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.14/Nuvia-Windows-1.0.14-x64.msi"><strong>Скачать для Windows x64</strong></a> · <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.14/Nuvia-Windows-1.0.14-arm64.msi"><strong>Скачать для Windows ARM64</strong></a>
 <br>Windows 11 · x64 для Intel и AMD, ARM64 для Snapdragon и других процессоров ARM64.
 
-[Скачать и установить](https://github.com/Nuvia-VPN/releases) · [Что нового](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.12)
+[Скачать и установить](https://github.com/Nuvia-VPN/releases) · [Что нового](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.13)
 
 [Официальный сайт](https://nuviapro.org/) · [English](https://nuviapro.org/en/)
 
 </div>
 
-**Nuvia 1.4.12 для Android 7.0 и новее, 64-разрядных устройств.**
+**Nuvia 1.4.13 для Android 7.0 и новее, 64-разрядных устройств.**
 
-Маршрут каждого соединения определяют правила выбранной VPN-локации. При смене локации приложение применяет её правила. Раздел «Маршрутизация» скрыт. Ранее заданные исключения для отдельных приложений больше не действуют.
+Обновление подписки использует текущую сеть телефона, включая активный сторонний VPN. При сетевом сбое приложение пробует доступный запасной маршрут.
 
-Скачайте [APK 1.4.12](https://github.com/Nuvia-VPN/releases/releases/download/v1.4.12/Nuvia.apk) и установите его поверх прежней версии. Аккаунт и настройки сохранятся.
+Скачайте [APK 1.4.13](https://github.com/Nuvia-VPN/releases/releases/download/v1.4.13/Nuvia.apk) и установите его поверх прежней версии. Аккаунт и настройки сохранятся.
 
 - **Free — 1 ГБ в сутки.** Начать можно без почты.
 - **PRO — 500 ГБ в месяц.**
