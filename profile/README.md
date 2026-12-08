@@ -6,23 +6,23 @@
 
 Приложение для удобного подключения к VPN.
 
-<a href="https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/2c52268840b6596465318635f797867d2a91822a/assets/install-android.svg" width="320" alt="Скачать Nuvia для Android"></a>
+<a href="https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/46c8521bf07f50bc70d7c9405e24dba26562a99d/assets/install-android.svg" width="320" alt="Скачать Nuvia для Android"></a>
 <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.14/Nuvia-Windows-1.0.14-x64.msi"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/main/assets/install-windows.svg" width="320" alt="Скачать Nuvia для Windows x64"></a>
 
 <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.14/Nuvia-Windows-1.0.14-x64.msi"><strong>Скачать для Windows x64</strong></a> · <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.14/Nuvia-Windows-1.0.14-arm64.msi"><strong>Скачать для Windows ARM64</strong></a>
 <br>Windows 11 · x64 для Intel и AMD, ARM64 для Snapdragon и других процессоров ARM64.
 
-[Скачать и установить](https://github.com/Nuvia-VPN/releases) · [Что нового](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.13)
+[Скачать и установить](https://github.com/Nuvia-VPN/releases) · [Что нового](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.14)
 
 [Официальный сайт](https://nuviapro.org/) · [English](https://nuviapro.org/en/)
 
 </div>
 
-**Nuvia 1.4.13 для Android 7.0 и новее, 64-разрядных устройств.**
+**Nuvia 1.4.14 для Android 7.0 и новее, 64-разрядных устройств.**
 
-Обновление подписки использует текущую сеть телефона, включая активный сторонний VPN. При сетевом сбое приложение пробует доступный запасной маршрут.
+На Android 7–10 улучшено обновление подписки при включённом VPN другого приложения. На Android 7.0 и 7.1 исправлено подключение к резервным серверам Nuvia.
 
-Скачайте [APK 1.4.13](https://github.com/Nuvia-VPN/releases/releases/download/v1.4.13/Nuvia.apk) и установите его поверх прежней версии. Аккаунт и настройки сохранятся.
+Скачайте [APK 1.4.14](https://github.com/Nuvia-VPN/releases/releases/download/v1.4.14/Nuvia.apk) и установите его поверх прежней версии. Аккаунт и настройки сохранятся.
 
 - **Free — 1 ГБ в сутки.** Начать можно без почты.
 - **PRO — 500 ГБ в месяц.**
