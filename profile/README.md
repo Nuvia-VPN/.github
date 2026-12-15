@@ -7,10 +7,10 @@
 Приложение для удобного подключения к VPN.
 
 <a href="https://github.com/Nuvia-VPN/releases/releases/latest/download/Nuvia.apk"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/46c8521bf07f50bc70d7c9405e24dba26562a99d/assets/install-android.svg" width="320" alt="Скачать Nuvia для Android"></a>
-<a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.19/Nuvia-Windows-1.0.19-x64.msi"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/main/assets/install-windows.svg" width="320" alt="Скачать Nuvia для Windows x64"></a>
+<a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.20/Nuvia-Windows-1.0.20-x64.msi"><img src="https://raw.githubusercontent.com/Nuvia-VPN/.github/main/assets/install-windows.svg" width="320" alt="Скачать Nuvia для Windows x64"></a>
 
-<strong>Windows x64</strong> <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.19/Nuvia-Windows-1.0.19-x64.exe">EXE</a> / <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.19/Nuvia-Windows-1.0.19-x64.msi">MSI</a> &nbsp;·&nbsp; <strong>Windows ARM64</strong> <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.19/Nuvia-Windows-1.0.19-arm64.exe">EXE</a> / <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.19/Nuvia-Windows-1.0.19-arm64.msi">MSI</a>
-<br>Windows 11 · x64 для Intel и AMD, ARM64 для Snapdragon и других процессоров ARM64. <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.19/SHA256SUMS">SHA-256 установщиков</a>.
+<strong>Windows x64</strong> <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.20/Nuvia-Windows-1.0.20-x64.exe">EXE</a> / <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.20/Nuvia-Windows-1.0.20-x64.msi">MSI</a> &nbsp;·&nbsp; <strong>Windows ARM64</strong> <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.20/Nuvia-Windows-1.0.20-arm64.exe">EXE</a> / <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.20/Nuvia-Windows-1.0.20-arm64.msi">MSI</a>
+<br>Windows 11 · x64 для Intel и AMD, ARM64 для Snapdragon и других процессоров ARM64. <a href="https://github.com/Nuvia-VPN/releases/releases/download/windows-1.0.20/SHA256SUMS">SHA-256 установщиков</a>.
 
 [Скачать и установить](https://github.com/Nuvia-VPN/releases) · [Что нового](https://github.com/Nuvia-VPN/releases/releases/tag/v1.4.14)
 
